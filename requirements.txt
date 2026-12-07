@@ -1,0 +1,8 @@
+﻿shap==0.50.0
+pylint==4.0.4
+autopep8==2.3.2
+matplotlib
+seaborn
+pandas
+scikit-learn
+joblib
